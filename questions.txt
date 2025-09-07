@@ -1,0 +1,12 @@
+Hydrogen bonding is stronger than metallic bonding |True|False|2
+The voltage of a circuit is equal to the electric current divided by the total resistance in the circuit |True|False|2
+Energy cannot be created but it can be destroyed |True|False|2
+The circadian rhythm regulates the sleep wake cycle every 24 hours |True|False|1
+The state of homeostasis is controlled by the hypothalamus in the brain |True|False|1
+The main function of chloroplasts in a plant cell is to provide structural support and protection to the cell |True|False|2
+The chemical formula for Carbon dioxide is CO2 |True|False|1
+A high amplitude in a sound wave indicates a high pitch of the sound |True|False|2
+The building blocks of proteins are amino acids|True|False|1
+In redox reactions, oxidation is the loss of electrons while reudction is the gain of electrons|True|False|1
+
+
